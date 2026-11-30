@@ -92,8 +92,11 @@ function normPhone(v) {
 }
 
 /* ---------- notifications to the doctor's phone ---------- */
+/* Accept the token under either name (TELEGRAM_BOT_TOKEN or telegram_token). */
+const tgToken = () => process.env.TELEGRAM_BOT_TOKEN || process.env.telegram_token || process.env.TELEGRAM_TOKEN || "";
+
 async function tg(method, payload) {
-  const token = process.env.TELEGRAM_BOT_TOKEN;
+  const token = tgToken();
   if (!token) return { ok: false, description: "no token" };
   const res = await fetch(`https://api.telegram.org/bot${token}/${method}`, {
     method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload)
@@ -138,7 +141,7 @@ function keyboard(b, status) {
 async function notifyDoctor(b) {
   let delivered = false;
 
-  if (process.env.TELEGRAM_BOT_TOKEN && process.env.TELEGRAM_CHAT_ID) {
+  if (tgToken() && process.env.TELEGRAM_CHAT_ID) {
     try {
       const r = await tg("sendMessage", {
         chat_id: process.env.TELEGRAM_CHAT_ID, text: cardText(b, "pending"), parse_mode: "HTML",
@@ -159,24 +162,6 @@ async function notifyDoctor(b) {
       });
       if (res.ok) delivered = true;
     } catch (e) { console.error("ntfy failed:", e.message); }
-  }
-  // WhatsApp message to the doctor's own number via CallMeBot (free, no domain or business account needed)
-  if (process.env.CALLMEBOT_APIKEY) {
-    try {
-      const phone = (process.env.CALLMEBOT_PHONE || config().whatsapp).replace(/\D/g, "");
-      const text = [
-        "New appointment request",
-        `${b.name} (${b.age} yrs)`,
-        `Phone: +${b.phone}`,
-        `Concern: ${b.concern}`,
-        b.details ? `Details: ${b.details}` : null,
-        `When: ${fmtDate(b.date)} at ${fmtTime(b.slot)}`,
-        `Reply to patient: https://wa.me/${b.phone}`
-      ].filter(Boolean).join("\n");
-      const url = `https://api.callmebot.com/whatsapp.php?phone=${phone}&text=${encodeURIComponent(text)}&apikey=${encodeURIComponent(process.env.CALLMEBOT_APIKEY)}`;
-      const res = await fetch(url);
-      if (res.ok) delivered = true; else console.error("CallMeBot error:", res.status);
-    } catch (e) { console.error("CallMeBot failed:", e.message); }
   }
   return delivered;
 }
