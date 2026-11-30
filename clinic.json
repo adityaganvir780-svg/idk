@@ -1,0 +1,33 @@
+{
+  "clinicName": "Your Derma Clinic",
+  "doctorName": "Dr. Your Name",
+  "city": "Your City",
+  "whatsapp": "919373662442",
+  "whatsappDisplay": "+91 93730 62442",
+  "address": "Your clinic address",
+
+  "openDays": [1, 2, 3, 4, 5, 6],
+  "hours": { "open": "10:00", "close": "19:00" },
+  "lunch": { "from": "13:00", "to": "14:00" },
+  "slotMinutes": 20,
+  "bufferMinutes": 30,
+  "bookAheadDays": 30,
+  "holidays": [],
+
+  "concerns": [
+    { "icon": "🔴", "name": "Acne & Pimples",       "desc": "Breakouts, oily skin and marks." },
+    { "icon": "🌗", "name": "Pigmentation",         "desc": "Dark spots, melasma and uneven tone." },
+    { "icon": "🌿", "name": "Eczema & Rashes",      "desc": "Itching, dryness and irritation." },
+    { "icon": "💇", "name": "Hair Fall & Dandruff", "desc": "Thinning hair and scalp problems." },
+    { "icon": "✨", "name": "Anti-ageing",          "desc": "Fine lines, dullness and skin health." },
+    { "icon": "🩹", "name": "Scars & Marks",        "desc": "Acne scars and old marks." }
+  ],
+  "treatments": [
+    { "icon": "🩺", "name": "Skin Consultation",    "desc": "Examination and a personal care plan." },
+    { "icon": "🧴", "name": "Medical Facials",      "desc": "Skin-type specific clinical facials." },
+    { "icon": "🧪", "name": "Chemical Peels",       "desc": "Doctor-supervised peels." },
+    { "icon": "💡", "name": "Laser Treatments",     "desc": "Advised after consultation." },
+    { "icon": "💧", "name": "Hair & Scalp Therapy", "desc": "Treatments for hair and scalp care." },
+    { "icon": "📋", "name": "Follow-up Visits",     "desc": "Track your progress with the doctor." }
+  ]
+}

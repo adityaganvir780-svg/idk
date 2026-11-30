@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Best Skin &amp; Hair Clinic Near You | Book Dermatologist Online – Your Derma Clinic</title>
+  <meta name="description" content="Looking for the best skin care clinic near you? Book a dermatologist appointment online in 30 seconds. Acne, pigmentation, hair fall, eczema and more. Doctor gets your request instantly." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Best Skin &amp; Hair Clinic Near You – Book Online" />
+  <meta property="og:description" content="Pick a live time slot and the doctor is notified instantly. Acne, pigmentation, hair fall, eczema and more." />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["MedicalClinic", "Dermatology"],
+    "name": "Your Derma Clinic",
+    "telephone": "+919373662442",
+    "medicalSpecialty": "Dermatology",
+    "address": { "@type": "PostalAddress", "streetAddress": "Your clinic address", "addressLocality": "Your City", "addressCountry": "IN" },
+    "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "19:00" }],
+    "availableService": [
+      { "@type": "MedicalProcedure", "name": "Acne treatment" },
+      { "@type": "MedicalProcedure", "name": "Pigmentation treatment" },
+      { "@type": "MedicalProcedure", "name": "Hair fall treatment" }
+    ]
+  }
+  </script>
+  <meta name="theme-color" content="#0f9d8a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="alternate" type="application/rss+xml" title="Skin care blog" href="/blog/feed.xml" />
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+
+  <header class="nav">
+    <a href="#home" class="logo">✨ <span id="logoText">Your Derma Clinic</span></a>
+    <button id="menuBtn" class="menu-btn" type="button" aria-label="Menu">☰</button>
+    <nav id="navLinks" class="links">
+      <a href="#concerns">Skin concerns</a>
+      <a href="#treatments">Treatments</a>
+      <a href="#how">How it works</a>
+      <a href="#doctor">Doctor</a>
+      <a href="/blog/">Blog</a>
+      <a href="#book" class="btn small">Book now</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO with 3D scene -->
+    <section id="home" class="hero">
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <div class="wrap hero-copy">
+        <p class="eyebrow">Dermatology &amp; skin care</p>
+        <h1>Healthy skin starts with <span>the right appointment.</span></h1>
+        <p class="lead">Choose a time slot, tell us about your skin concern and the doctor is notified instantly. No calls, no waiting.</p>
+        <div class="hero-cta">
+          <a href="#book" class="btn">Book appointment</a>
+          <button id="openChatHero" class="btn ghost" type="button">🤖 Chat with assistant</button>
+        </div>
+        <ul class="badges">
+          <li>🕒 Live time slots</li>
+          <li>⚡ Doctor alerted instantly</li>
+          <li>🔒 Private &amp; secure</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONCERNS -->
+    <section id="concerns" class="section">
+      <div class="wrap">
+        <h2 class="reveal">Skin &amp; hair concerns we treat</h2>
+        <p class="sub reveal">Tap a concern to start your booking.</p>
+        <div id="concernGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <!-- TREATMENTS -->
+    <section id="treatments" class="section alt">
+      <div class="wrap">
+        <h2 class="reveal">Treatments</h2>
+        <p class="sub reveal">Your doctor will advise what suits you after a consultation.</p>
+        <div id="treatGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="section">
+      <div class="wrap">
+        <h2 class="reveal">How booking works</h2>
+        <div class="grid steps">
+          <div class="card tilt reveal"><div class="num">1</div><h3>Pick a slot</h3><p>Choose your date and an available time.</p></div>
+          <div class="card tilt reveal"><div class="num">2</div><h3>Tell us your concern</h3><p>Share what's bothering you and for how long.</p></div>
+          <div class="card tilt reveal"><div class="num">3</div><h3>Doctor confirms</h3><p>Your request goes straight to the doctor's phone. We confirm your slot on WhatsApp.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOCTOR -->
+    <section id="doctor" class="section alt">
+      <div class="wrap narrow center-text">
+        <h2 class="reveal">Meet your doctor</h2>
+        <div class="card doctor reveal">
+          <div class="avatar" aria-hidden="true">👩‍⚕️</div>
+          <h3 id="docName">Dr. Your Name</h3>
+          <p class="muted">Dermatologist · Add qualifications and experience here.</p>
+          <p>Write two or three lines about your approach to patient care. Edit this text in index.html.</p>
+          <p class="doc-contact">📞 <a id="docPhone" href="#" target="_blank" rel="noopener">+91 93730 62442</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" class="section">
+      <div class="wrap">
+        <h2 class="reveal">Skin care advice from our doctor</h2>
+        <p class="sub reveal">Simple, honest guides on skin and hair health.</p>
+        <div id="blogGrid" class="grid"></div>
+        <p class="center-text"><a class="btn ghost small" href="/blog/">Read all articles</a></p>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="book" class="section">
+      <div class="wrap narrow">
+        <h2 class="reveal">Book an appointment</h2>
+        <p class="sub reveal">Pick a date and time. Your request goes straight to the doctor's phone.</p>
+
+        <form id="bookForm" class="form card" novalidate>
+          <div class="hp" aria-hidden="true"><label>Website <input id="bWebsite" type="text" tabindex="-1" autocomplete="off" /></label></div>
+          <label>Full name <input id="bName" type="text" autocomplete="name" maxlength="60" /></label>
+          <div class="row">
+            <label>Phone number <input id="bPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile" /></label>
+            <label>Age <input id="bAge" type="number" min="1" max="110" inputmode="numeric" /></label>
+          </div>
+          <label>Skin / hair concern <select id="bConcern"></select></label>
+          <label id="otherWrap" hidden>Describe your concern <input id="bOther" type="text" maxlength="80" /></label>
+          <label>Details and possible cause <textarea id="bDetails" rows="3" maxlength="500" placeholder="How long have you had it? Did it start after something (new product, food, medicine, stress)?"></textarea></label>
+
+          <label>Preferred date <input id="bDate" type="date" /></label>
+          <div>
+            <div class="label-like">Available time slots</div>
+            <div id="slotGrid" class="slots" role="radiogroup" aria-label="Time slots"></div>
+            <p id="slotHint" class="muted small">Choose a date to see available times.</p>
+          </div>
+
+          <label class="check">
+            <input id="bConsent" type="checkbox" />
+            <span>I agree to share this health information with the clinic to arrange my appointment.</span>
+          </label>
+
+          <button class="btn" type="submit">📲 Request appointment</button>
+          <p id="bMsg" class="msg" role="status"></p>
+          <a id="bFallback" class="btn ghost small" target="_blank" rel="noopener" hidden>Send on WhatsApp instead</a>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-inner">
+        <div><strong id="footName">Your Derma Clinic</strong><br /><small id="footAddr"></small></div>
+        <div><a href="/blog/">Blog</a> · WhatsApp: <a id="footWa" href="#" target="_blank" rel="noopener">+91</a></div>
+      </div>
+      <p class="disclaimer">Results vary from person to person. This website does not provide medical advice or diagnosis. Please consult our doctor. Your details are used only to arrange your appointment.</p>
+      <small>© <span id="year"></span> All rights reserved.</small>
+    </div>
+  </footer>
+
+  <a id="fabWa" class="fab wa" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+  <button id="aiBtn" class="fab ai" type="button" aria-label="Open booking assistant">🤖</button>
+
+  <aside id="chat" class="chat" hidden aria-label="Booking assistant">
+    <div class="chat-head">
+      <strong>Booking assistant</strong>
+      <button id="chatClose" type="button" aria-label="Close chat">✕</button>
+    </div>
+    <div id="chatBody" class="chat-body"></div>
+    <div id="chatChips" class="chips"></div>
+    <form id="chatForm" class="chat-form">
+      <input id="chatInput" type="text" placeholder="Type here…" autocomplete="off" />
+      <button class="btn small" type="submit">Send</button>
+    </form>
+  </aside>
+
+</body>
+</html>

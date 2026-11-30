@@ -1,0 +1,12 @@
+{
+  "name": "derma-clinic-site",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Dermatology clinic site with instant booking alerts to the doctor's phone",
+  "scripts": {
+    "blog": "node tools/build-blog.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
